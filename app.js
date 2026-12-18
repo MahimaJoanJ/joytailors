@@ -1,7 +1,7 @@
 import Keycloak from "keycloak-js";
 //creating keycloak object (check the url,realm,clientID is crt as given in the keycloak)
 const keycloak = new Keycloak({
-    url: "http://localhost:8080",
+    url: "http://localhost:8180",
     realm: "joytailors ",
     clientId: "joy"
 });
